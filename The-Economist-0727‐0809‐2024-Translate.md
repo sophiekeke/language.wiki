@@ -62,3 +62,18 @@ Other leaders matter on particular issues, but none can match Germany’s overal
 
 And, without energetic German support, several items on the EU's to-do list now risk slipping into limbo.
 而且，如果没有德国的积极支持，欧盟的多个待办事项现在面临陷入停滞的风险。
+
+The first, enlarging the EU to Ukraine and other places, has been identified by Mr. Scholz as a priority for a "geopolitical Europe".
+首先，扩大欧盟至乌克兰和其他地区已被肖尔茨确立为“地缘政治欧洲”的优先事项。
+
+Yet to prevent the process from getting bogged down in bureaucracy, Germany must take the fight to other, more skeptical governments.
+然而，为了防止这一过程陷入官僚主义的困境，德国必须向其他更为怀疑的政府发起挑战。
+
+The EU will also have to reform itself as it prepares to grow, for instance by altering its expensive agricultural policies and cutting back national veto rights.
+欧盟在准备扩展时也必须进行自我改革，例如调整其高成本的农业政策并削减国家否决权。
+
+Completing the capital-markets union, a worthy-but-important project that should boost private investment in Europe,
+完成资本市场联盟，这是一项值得但重要的项目，应该能促进欧洲的私人投资。
+
+and the EU’s coming discussion over whether its internal market and state aid rules are up to scratch amid rising US-China tensions, will demand more of Germany.
+此外，欧盟即将讨论其内部市场和国家援助规则是否符合标准，特别是在美中紧张局势加剧的情况下，这将对德国提出更多要求。
