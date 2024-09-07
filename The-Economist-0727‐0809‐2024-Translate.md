@@ -45,4 +45,19 @@ Germany is finally upgrading its armed forces and sending arms to Ukraine, and h
 德国终于在升级其武装力量，并向乌克兰运送武器，同时改变了其能源政策。
 
 Yet Germany’s partners more often remain disappointed.
+然而，德国的合作伙伴往往还是感到失望。
 
+If so, that is because they take Mr. Scholz at his word when he says, as he did upon taking office in 2021, that Germany has a "special responsibility" for Europe.
+如果是这样，那是因为他们相信肖尔茨的话，他在2021年上任时表示，德国对欧洲负有“特殊责任”。
+
+This is truer than ever when leadership is lacking elsewhere.
+当其他地方缺乏领导力时，这句话比以往任何时候都更为真实。
+
+France, Germany’s traditional if sometimes wayward partner, is paralyzed after Emmanuel Macron’s ill-advised decision to hold early parliamentary elections last month.
+法国，德国传统但有时任性的伙伴，由于埃马纽埃尔·马克龙上个月草率决定举行提前议会选举，现在陷入瘫痪。
+
+Other leaders matter on particular issues, but none can match Germany’s overall heft.
+其他领导人在某些问题上很重要，但没有人能与德国的整体影响力相提并论。
+
+And, without energetic German support, several items on the EU's to-do list now risk slipping into limbo.
+而且，如果没有德国的积极支持，欧盟的多个待办事项现在面临陷入停滞的风险。
