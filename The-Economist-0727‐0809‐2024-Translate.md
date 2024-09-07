@@ -29,3 +29,22 @@ As chancellor, Mr. Scholz appears to have no aptitude for Mrs. Merkel’s patien
 At summits of EU leaders he states the German position and appears surprised when others fail to fall into line.
 在欧盟领导人峰会上，他阐述了德国的立场，当其他人没有遵循时，他显得很惊讶。
 
+Dashed expectations of German leadership are neither new nor easily overcome.
+对德国领导力的期望落空既不是新鲜事，也不容易克服。
+
+Coalitions, courts and the country’s federal structure make decision-making cumbersome.
+联盟、法院和国家的联邦结构使得决策变得繁琐。
+
+Sometimes, things do work.
+有时，事情确实会起作用。
+
+The Zeitenwende was a genuine change to Germany’s foreign and security policy set out by Mr. Scholz in the wake of Russia’s invasion of Ukraine in 2022.
+“时代转折”是肖尔茨在2022年俄罗斯入侵乌克兰后提出的德国外交和安全政策的真正转变。
+
+Germany is finally upgrading its armed forces and sending arms to Ukraine, and has transformed its energy policy.
+德国终于在升级其武装力量，并向乌克兰运送武器，同时改变了其能源政策。
+
+Yet Germany’s old alliances are being reshaped as its friends work around it.
+然而，随着德国的盟友绕过它，旧的联盟正在重塑。
+
+
