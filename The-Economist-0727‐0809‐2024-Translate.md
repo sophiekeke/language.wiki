@@ -44,7 +44,5 @@ The Zeitenwende was a genuine change to Germany’s foreign and security policy 
 Germany is finally upgrading its armed forces and sending arms to Ukraine, and has transformed its energy policy.
 德国终于在升级其武装力量，并向乌克兰运送武器，同时改变了其能源政策。
 
-Yet Germany’s old alliances are being reshaped as its friends work around it.
-然而，随着德国的盟友绕过它，旧的联盟正在重塑。
-
+Yet Germany’s partners more often remain disappointed.
 
