@@ -76,4 +76,4 @@ Completing the capital-markets union, a worthy-but-important project that should
 完成资本市场联盟，这是一项值得但重要的项目，应该能促进欧洲的私人投资。
 
 and the EU’s coming discussion over whether its internal market and state aid rules are up to scratch amid rising US-China tensions, will demand more of Germany.
-此外，欧盟即将讨论其内部市场和国家援助规则是否符合标准，特别是在美中紧张局势加剧的情况下，这将对德国提出更多要求。
+随着美中紧张局势的加剧，欧盟即将就其内部市场和国家援助规则是否符合标准展开讨论，这将对德国提出更高的要求。
