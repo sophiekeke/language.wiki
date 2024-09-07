@@ -77,3 +77,15 @@ Completing the capital-markets union, a worthy-but-important project that should
 
 and the EU’s coming discussion over whether its internal market and state aid rules are up to scratch amid rising US-China tensions, will demand more of Germany.
 随着美中紧张局势的加剧，欧盟即将就其内部市场和国家援助规则是否符合标准展开讨论，这将对德国提出更高的要求。
+
+The good news is that the chancellor has decent instincts on these issues.
+好消息是，总理在这些问题上有着良好的直觉。
+
+He also has a useful ally in Ursula von der Leyen, who has become one of the most powerful presidents of the European Commission for decades.
+他还有一个有力的盟友乌尔苏拉·冯·德莱恩，她已经成为几十年来最有影响力的欧盟委员会主席之一。
+
+As a former German cabinet minister, Mrs. von der Leyen has antennae finely tuned to the sensitivities of her homeland, even if she hails from a party now in opposition there.
+作为德国前内阁部长，冯·德莱恩对祖国的敏感问题有着高度敏锐的嗅觉，即使她现在来自一个反对党派。
+
+Having secured a second five-year term last week, she will have political capital to spend.
+上周她赢得了第二个五年任期，因此将拥有可以运用的政治资本。
