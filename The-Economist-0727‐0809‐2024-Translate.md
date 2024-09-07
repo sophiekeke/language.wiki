@@ -89,3 +89,18 @@ As a former German cabinet minister, Mrs. von der Leyen has antennae finely tune
 
 Having secured a second five-year term last week, she will have political capital to spend.
 上周她赢得了第二个五年任期，因此将拥有可以运用的政治资本。
+
+The bad news is that time is tight.
+坏消息是时间很紧迫。
+
+All three of Germany's ruling parties took a pasting in last month’s European elections and are bracing for another in state elections in September.
+德国的三个执政党在上个月的欧洲选举中遭遇惨败，正在为9月的州选举做准备。
+
+As attention turns to Germany’s next election, due in autumn 2025, its government could ease off the accelerator in Europe and focus more at home.
+随着人们将注意力转向定于2025年秋季的德国大选，政府可能会放慢在欧洲的步伐，更多关注国内事务。
+
+With geopolitical risks growing and the economy stagnating, that would be short-sighted and dangerous.
+随着地缘政治风险增加和经济停滞，这样做将是目光短浅且危险的。
+
+Mr. Scholz, and Germany, need to step up.
+肖尔茨先生和德国需要挺身而出。
